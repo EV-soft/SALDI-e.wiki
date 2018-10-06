@@ -3,4 +3,4 @@ You can see a demo of the running program here: <a href="https://ev-soft.dk/sald
 
 The program is developed in Danish, and not all is translated into other languages yet.
 
-By adding: "?sprog=en" (or "&sprog=en") in the browser's address field, English is used to the extent that translated phrases are available.
+By adding: "?lng=en" (or "&lng=en") in the browser's address field, English is used to the extent that translated phrases are available.
